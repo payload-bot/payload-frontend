@@ -7,3 +7,20 @@
 @theme inline {
 --font-sans: var(--font-roboto);
 }
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+
+  :where(a[href], button):focus-visible {
+    outline: 3px solid var(--color-sky-700);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :where(a[href], button):focus-visible {
+      outline-color: var(--color-sky-400);
+    }
+  }
+}
