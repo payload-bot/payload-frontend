@@ -3,7 +3,8 @@
     "env.d.ts",
     "**/*.ts",
     "**/*.tsx",
-    "./worker-configuration.d.ts"
+    "./worker-configuration.d.ts",
+    "./.cloudflare/types/index.d.ts"
   ],
   "compilerOptions": {
     "lib": [
