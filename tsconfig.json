@@ -1,17 +1,7 @@
 {
-  "include": [
-    "env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    "./worker-configuration.d.ts",
-    "./.cloudflare/types/index.d.ts"
-  ],
+  "include": ["env.d.ts", "**/*.ts", "**/*.tsx", "./.cloudflare/types/index.d.ts"],
   "compilerOptions": {
-    "lib": [
-      "DOM",
-      "DOM.Iterable",
-      "ES2019"
-    ],
+    "lib": ["DOM", "DOM.Iterable", "ES2019"],
     "isolatedModules": true,
     "esModuleInterop": true,
     "module": "ESNext",
@@ -20,7 +10,6 @@
     "resolveJsonModule": true,
     "target": "ES2019",
     "strict": true,
-    "baseUrl": ".",
     "noEmit": true,
     "allowJs": true,
     "forceConsistentCasingInFileNames": true
