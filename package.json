@@ -8,8 +8,8 @@
   "scripts": {
     "dev": "cf dev",
     "build": "cf build",
-    "preview": "cf previews deploy ./dist",
-    "deploy": "cf deploy"
+    "preview": "cf previews deploy --prebuilt",
+    "deploy": "cf deploy --prebuilt"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
