@@ -9,19 +9,21 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "generate-types": "wrangler types"
+    "generate-types": "wrangler types",
+    "deploy": "cf deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.7",
+    "@astrojs/cloudflare": "^15.0.0",
     "@tailwindcss/aspect-ratio": "^0.4.2",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.11"
+    "astro": "^7.5.1"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "^1.1.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.160.1"
+    "typescript": "^7.0.2"
   }
 }
