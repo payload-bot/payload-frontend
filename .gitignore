@@ -28,3 +28,5 @@ dist/
 !.dev.vars.example
 !.env.example
 .cloudflare/
+
+worker-configuration.d.ts
