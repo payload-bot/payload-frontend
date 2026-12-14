@@ -6,9 +6,9 @@
   "type": "module",
   "sideEffects": false,
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
+    "dev": "cf dev",
+    "build": "cf build",
+    "preview": "cf previews deploy ./dist",
     "deploy": "cf deploy"
   },
   "dependencies": {
