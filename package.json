@@ -9,7 +9,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "generate-types": "wrangler types",
     "deploy": "cf deploy"
   },
   "dependencies": {
