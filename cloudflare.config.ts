@@ -3,6 +3,6 @@ import { defineConfig } from "cf/config";
 export default defineConfig({
   worker: {
     name: "payload-frontend",
-    compatibilityDate: "2026-11-11",
+    compatibilityDate: "2026-12-13",
   },
 });
