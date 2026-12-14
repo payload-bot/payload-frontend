@@ -6,11 +6,11 @@
   "type": "module",
   "sideEffects": false,
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "generate-types": "wrangler types",
-    "deploy": "cf deploy"
+    "dev": "cf dev",
+    "build": "cf build",
+    "preview": "cf previews deploy",
+    "deploy": "cf deploy",
+    "generate-types": "cf workers types"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
